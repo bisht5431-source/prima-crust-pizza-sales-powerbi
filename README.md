@@ -34,7 +34,7 @@ This project delivers a **complete end-to-end analytics solution**:
 ## 📊 Live Dashboard Preview
 
 ### 🏠 Page 1 — Sales Overview & Trend Analysis
-![Sales Overview Dashboard](Screenshot_2026-04-15_152439.png)
+![Sales Overview Dashboard]([Screenshot_2026-04-15_152439.png])
 
 > *KPI cards, daily/monthly order trends, category & size breakdowns — all filterable by Pizza Category and date range.*
 
