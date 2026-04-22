@@ -34,12 +34,14 @@ This project delivers a **complete end-to-end analytics solution**:
 ## 📊 Live Dashboard Preview
 
 ### 🏠 Page 1 — Sales Overview & Trend Analysis
-![Sales Overview Dashboard]([Screenshot_2026-04-15_152439.png])
+<img width="1300" height="707" alt="Screenshot 2026-04-15 152439" src="https://github.com/user-attachments/assets/4f82efcd-59cc-46de-a8cd-4e737555f033" />
+
 
 > *KPI cards, daily/monthly order trends, category & size breakdowns — all filterable by Pizza Category and date range.*
 
 ### 🏆 Page 2 — Best Sellers & Worst Sellers Deep Dive
-![Best & Worst Sellers Dashboard](Screenshot_2026-04-15_152507.png)
+<img width="1310" height="720" alt="Screenshot 2026-04-15 152507" src="https://github.com/user-attachments/assets/494f3459-e64b-45e6-8afc-d5873491ae44" />
+
 
 > *Top 5 and Bottom 5 pizzas ranked by Revenue, Quantity, and Total Orders — with interactive toggles.*
 
